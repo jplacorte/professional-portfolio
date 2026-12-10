@@ -23,7 +23,6 @@ export function personJsonLd(): JsonLd {
       'Node.js',
       'Hono',
       'Nest.js',
-      'Go',
       'PostgreSQL',
       'Firestore',
       'Docker',

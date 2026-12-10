@@ -3,7 +3,7 @@
 [![CI](https://github.com/jplacorte/professional-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/jplacorte/professional-portfolio/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/jplacorte/professional-portfolio/actions/workflows/codeql.yml/badge.svg)](https://github.com/jplacorte/professional-portfolio/actions/workflows/codeql.yml)
 
-**Live:** [john-phillip-lacorte.vercel.app](https://john-phillip-lacorte.vercel.app)
+**Live:** [dev-phillip.cc](https://www.dev-phillip.cc)
 
 Portfolio and case studies. A static-first [Astro](https://astro.build) site with typed MDX content,
 native-API motion, a strict hash-based Content Security Policy and one serverless function. It's tested end to

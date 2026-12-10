@@ -2,7 +2,7 @@
 // `url` must be the live domain: canonical links, the sitemap and social previews are built from it.
 
 export const SITE = {
-  url: 'https://john-phillip-lacorte.vercel.app',
+  url: 'https://www.dev-phillip.cc',
   name: 'John Phillip Febrero Lacorte',
   shortName: 'John Phillip Febrero Lacorte',
   /** Used in first-person copy: "I'm John Phillip". */
@@ -16,10 +16,10 @@ export const SITE = {
   timezone: 'Asia/Manila',
   email: 'jaypeelacorte28@gmail.com',
   description:
-    'Senior full stack engineer with 6+ years of experience building production web applications in TypeScript, Node.js, React, Next.js and Go — from client brief to CI/CD and the cloud bill.',
+    'Senior full stack engineer with 6+ years of experience building production web applications in TypeScript, Node.js, React and Next.js — from client brief to CI/CD and the cloud bill.',
   availability: {
     open: true,
-    label: 'Open to senior and lead engineering roles',
+    label: 'Open to senior software engineering roles',
   },
   links: {
     github: 'https://github.com/jplacorte',

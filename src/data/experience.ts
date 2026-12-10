@@ -34,7 +34,6 @@ export const EXPERIENCE: Role[] = [
     location: 'London, England (Remote)',
     highlights: [
       'Architected and maintained high-performance backend services in Node.js and Hono on Google Cloud Platform, enforcing runtime validation and end-to-end type safety with Zod schemas shared between API and client.',
-      'Built and maintained production Go services alongside the team’s senior Go engineer, shipping features across both the Go and TypeScript codebases.',
       'Containerized services with Docker for consistent local development and Google Cloud Platform deployments, working in a Turborepo monorepo that shared types, configs, and build tooling across apps and packages.',
       'Designed REST API contracts and Firestore data models for new features — structuring collections, documents, and composite indexes around query patterns to balance read performance, cost, and backward compatibility.',
       'Owned features end to end — technical scoping and estimates with product and design, implementation, release, and production support.',
@@ -103,7 +102,6 @@ export const SKILLS: SkillGroup[] = [
       'Nest.js',
       'Hono',
       'Vue.js',
-      'Go',
       'Python',
       'PHP',
       'Tailwind CSS',
@@ -147,7 +145,6 @@ export const MARQUEE = [
   'Hono',
   'Nest.js',
   'Vue',
-  'Go',
   'PostgreSQL',
   'Firestore',
   'Prisma',
